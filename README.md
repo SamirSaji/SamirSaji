@@ -6,9 +6,7 @@ with 50,000+ daily active users.
 
 These days I mostly work on AI products: speech-to-text pipelines, a WhatsApp
 agent for retail teams, and the evals that tell us if a prompt or model change
-is really better. Before that, mostly React Native and React apps, including
-[Nimbly](https://play.google.com/store/apps/details?id=com.sustainnovationgroup.sharpnsights)
-and [Nimbly Lite](https://play.google.com/store/apps/details?id=com.sustainnovationgroup.nimblylite).
+is really better. Before that, mostly React Native and React apps.
 
 **Stack:** TypeScript, Python, Go, React, React Native, Next.js, Node.js,
 FastAPI, MongoDB, PostgreSQL, AWS
