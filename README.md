@@ -8,16 +8,15 @@ These days I mostly work on AI products: speech-to-text pipelines, a WhatsApp
 agent for retail teams, and the evals that tell us if a prompt or model change
 is really better. Before that, mostly React Native and React apps.
 
+I like the problems that show up with scale and concurrency: event-driven
+pipelines, concurrent uploads, offline sync, race conditions and slow database
+queries.
+
 **Stack:** TypeScript, Python, Go, React, React Native, Next.js, Node.js,
 FastAPI, MongoDB, PostgreSQL, AWS
-
-**Open source:** merged fixes in
-[Microsoft VS Code](https://github.com/microsoft/vscode/pull/323856) and
-[Roo Code](https://github.com/RooCodeInc/Roo-Code/pull/1271)
 
 My day-to-day work is in private repos under
 [@samir-nimbly](https://github.com/samir-nimbly).
 
-- [mohammedsamir.netlify.app](https://mohammedsamir.netlify.app)
 - [linkedin.com/in/samirsaji](https://www.linkedin.com/in/samirsaji)
 - samirsaji13@gmail.com
