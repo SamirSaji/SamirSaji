@@ -15,14 +15,6 @@ queries.
 **Stack:** TypeScript, Python, Go, React, React Native, Next.js, Node.js,
 FastAPI, MongoDB, PostgreSQL, AWS
 
-**Open source:**
-
-- [microsoft/vscode](https://github.com/microsoft/vscode/pull/323856): fixed chat
-  image attachments being silently dropped when signed out of GitHub (merged, from
-  my work account)
-- [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code/pull/1271): fixed
-  dark text on a dark background in the light theme context menu (merged)
-
 My day-to-day work is in private repos under
 [@samir-nimbly](https://github.com/samir-nimbly).
 
